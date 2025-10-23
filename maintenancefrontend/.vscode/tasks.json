@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Add http package",
+			"type": "shell",
+			"command": "flutter",
+			"args": [
+				"pub",
+				"add",
+				"http"
+			],
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}
